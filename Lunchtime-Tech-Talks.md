@@ -35,4 +35,4 @@ Unless indicated otherwise all Tech Talks start at 1:00pm on Tuesdays on Zoom an
 
 The schedule of previous tech talks, and links to any slides etc., can be found [here](https://github.com/alan-turing-institute/REG-knowledge-sharing/wiki/Previous-Tech-Talks).
 
-Talks prior to 2026 can be found [here](https://github.com/alan-turing-institute/DataScienceSkills/wiki/Previous-Tech-Talks)
+Talks prior to 2026 can be found [here](https://github.com/alan-turing-institute/DataScienceSkills/wiki/Previous-Tech-Talks) (not public)
