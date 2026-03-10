@@ -22,7 +22,7 @@ Unless indicated otherwise all Tech Talks start at 1:00pm on Tuesdays on Zoom an
 | March | 24 | Levan & Camila (RED) | HeartFM project overview and plans - a foundation model for cardiac imaging | Jack Good |
 | March | 31 | Francisco Gomez Medina (RAM) and Sizhe Yuen (Turing RA) | Building an AI Data Engineer | Jack Good |
 | April | 7 | Kat Goldmann (REG) | AMBER project overview | Jack Good |
-| April | 14 | - | - | Jack Good |
+| April | 14 | Ed Chapman, Helen Little, Tim Hobson (REG) | Smoke & Mirrors - outwitting OT malware | Jack Good |
 | April | 21 | - | - | Jack Good |
 | April | 28 | - | - | Jack Good |
 | May | 5 | - | - | Jack Good |
