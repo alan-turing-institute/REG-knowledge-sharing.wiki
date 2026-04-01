@@ -22,8 +22,8 @@ Unless indicated otherwise all Tech Talks start at 1:00pm on Tuesdays on Zoom an
 | March | 31 | Francisco Gomez Medina (RAM) and Sizhe Yuen (Turing RA) | Building an AI Data Engineer | Jack Good |
 | April | 7 | Kat Goldmann (REG) | AMBER project overview | Jack Good |
 | April | 14 | Ed Chapman, Helen Little, Tim Hobson (REG) | Smoke & Mirrors - outwitting OT malware | Jack Good |
-| April | 21 | David SJ (REG) | DMD | Jack Good |
-| April | 28 | Levan & Camila (REG) | HeartFM project overview and plans - a foundation model for cardiac imaging | Jack Good |
+| April | 21 | David Salvador-Jasin (REG) | Scalable Singular Value Decomposition for real world datasets | Jack Good |
+| April | 28 | Levan & Camila (REG) | HeartFM project overview | Jack Good |
 | May | 5 | - | - | Jack Good |
 | May | 12 | - | - | Jack Good |
 | May | 19 | - | - | Margaret Hamilton |
