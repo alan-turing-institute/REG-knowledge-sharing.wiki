@@ -17,9 +17,6 @@ Unless indicated otherwise all Tech Talks start at 1:00pm on Tuesdays on Zoom an
 
 | Month     | Date  | Speaker                         | Topic (if known)  | Meeting Room |                                                                         
 | --------: | ----: | -----------------               | ------------------------------- | -------------------- | 
-| March | 17 | Penelope Yong (REG) | What Really Goes On Inside Random Number Generation (and how to use that to win at Pokémon) | Jack Good |
-| March | 24 | - | - | Jack Good |
-| March | 31 | Francisco Gomez Medina (RAM) and Sizhe Yuen (Turing RA) | Building an AI Data Engineer | Jack Good |
 | April | 7 | Kat Goldmann (REG) | AMBER project overview | Jack Good |
 | April | 14 | Ed Chapman, Helen Little, Tim Hobson (REG) | Smoke & Mirrors - outwitting OT malware | Jack Good |
 | April | 21 | David Salvador-Jasin (REG) | Scalable Singular Value Decomposition for real world datasets | Jack Good |
