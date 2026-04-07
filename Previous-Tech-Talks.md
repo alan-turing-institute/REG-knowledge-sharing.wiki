@@ -4,6 +4,8 @@ This page shows a history of previous tech talks that have been given. If you ga
 
 | Month     | Date |  Speaker(s)    | Topic                        | Link(s)	                  |
 | --------: | ----:|  ------------ | ---------------------------- |	------------------------- |
+| March | 31 | Francisco Gomez Medina (RAM) and Sizhe Yuen (Turing RA) | Building an AI Data Engineer | [Recording](https://thealanturininstitute.sharepoint.com/:f:/s/ResearchEngineering/IgDH9XR0RG11Q4VWOnZBrnQWAWrgunvJb5oGNDe6RNNqtn8?e=sx8nqA) |
+| March | 17 | Penelope Yong (REG) | What Really Goes On Inside Random Number Generation (and how to use that to win at Pokémon) | [Recording](https://thealanturininstitute.sharepoint.com/:f:/s/ResearchEngineering/IgAJyEjsuhnYSaBQT1m3vDG1AW5WdJTHYXLOFxpfk3RjNwc?e=9dOLe2) 
 | March | 03 | David Salvador-Jasin (REG) | SVDROM: reduced order modeling of huge arrays using the singular value decomposition | [Recording](https://thealanturininstitute.sharepoint.com/:f:/s/ResearchEngineering/IgBvP5fgpnrdTqdJm6rmYQMhAcVXBrmTgJJ5Ck50hIrQjXU?e=JaV5k1) |
 | February | 26 | Sam Abbott (London School of Hygiene & Tropical Medicine) | **(Note different day - Thursday 2pm)** Composable probabilistic models for rigorous infectious disease modelling | [Recording](https://thealanturininstitute.sharepoint.com/:f:/s/ResearchEngineering/IgD_NoSzjqe1QJreeoYmBR88AZEAhgautIdvAXjr-wwTUgo?e=r8ClsR) |
 | February | 17 | Joseph White (The Observer) | Who's winning the global AI race? Tracking national AI capacity with the Global AI Index | [Recording](https://thealanturininstitute.sharepoint.com/:f:/s/ResearchEngineering/IgDrVbLV5xN_SICpOQFqrgeVAYdv927nqb69QQwutviMQ2Y?e=fXD4gO) |
