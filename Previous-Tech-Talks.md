@@ -1,5 +1,7 @@
 This page shows a history of previous tech talks that have been given. If you gave a talk and have some slides, code, text or anything else you'd like to share, please add them to the Link(s) column.
 
+Talks prior to 2026 can be found [here](https://github.com/alan-turing-institute/DataScienceSkills/wiki/Previous-Tech-Talks-(before-2026)) (not public)
+
 ## 2026
 
 | Month     | Date |  Speaker(s)    | Topic                        | Link(s)	                  |
