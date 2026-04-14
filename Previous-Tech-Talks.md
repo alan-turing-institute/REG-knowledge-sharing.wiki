@@ -6,7 +6,7 @@ Talks prior to 2026 can be found [here](https://github.com/alan-turing-institute
 
 | Month     | Date |  Speaker(s)    | Topic                        | Link(s)	                  |
 | --------: | ----:|  ------------ | ---------------------------- |	------------------------- |
-| April | 14 | Ed Chapman, Helen Little, Tim Hobson (REG) | Smoke & Mirrors - outwitting OT malware | [Recording](https://thealanturininstitute.sharepoint.com/:f:/s/ResearchEngineering/IgBsecUjcdWoRonBdydkV7L3ASN4lhSvDsaY32R_jcUO3uM?e=J9WdW6) |
+| April | 14 | Ed Chapman, Helen Little, Tim Hobson (REG) | Smoke & Mirrors - outwitting OT malware | [Recording](https://thealanturininstitute.sharepoint.com/:f:/s/ResearchEngineering/IgAm9GJphTPXSbdz9DksEdpHAUHqGmWtcBKGs7d_KdpEBx4?e=wPue94) |
 | April | 7 | Kat Goldmann (REG) | AMBER project overview | [Recording](https://thealanturininstitute.sharepoint.com/:f:/s/ResearchEngineering/IgBsecUjcdWoRonBdydkV7L3ASN4lhSvDsaY32R_jcUO3uM?e=J9WdW6) |
 | March | 31 | Francisco Gomez Medina (RAM) and Sizhe Yuen (Turing RA) | Building an AI Data Engineer | [Recording](https://thealanturininstitute.sharepoint.com/:f:/s/ResearchEngineering/IgDH9XR0RG11Q4VWOnZBrnQWAWrgunvJb5oGNDe6RNNqtn8?e=sx8nqA) |
 | March | 17 | Penelope Yong (REG) | What Really Goes On Inside Random Number Generation (and how to use that to win at Pokémon) | [Recording](https://thealanturininstitute.sharepoint.com/:f:/s/ResearchEngineering/IgAJyEjsuhnYSaBQT1m3vDG1AW5WdJTHYXLOFxpfk3RjNwc?e=9dOLe2) 
