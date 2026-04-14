@@ -17,8 +17,6 @@ Unless indicated otherwise all Tech Talks start at 1:00pm on Tuesdays on Zoom an
 
 | Month     | Date  | Speaker                         | Topic (if known)  | Meeting Room |                                                                         
 | --------: | ----: | -----------------               | ------------------------------- | -------------------- | 
-| April | 7 | Kat Goldmann (REG) | AMBER project overview | Jack Good |
-| April | 14 | Ed Chapman, Helen Little, Tim Hobson (REG) | Smoke & Mirrors - outwitting OT malware | Jack Good |
 | April | 21 | David Salvador-Jasin (REG) | Scalable Singular Value Decomposition for real world datasets | Jack Good |
 | April | 28 | Levan & Camila (REG) | HeartFM project overview | Jack Good |
 | May | 5 | - | - | Jack Good |
