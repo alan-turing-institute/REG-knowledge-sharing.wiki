@@ -17,7 +17,7 @@ Unless indicated otherwise all Tech Talks start at 1:00pm on Tuesdays on Zoom an
 
 | Month     | Date  | Speaker                         | Topic (if known)  | Meeting Room |                                                                         
 | --------: | ----: | -----------------               | ------------------------------- | -------------------- | 
-| April | 21 | David Salvador-Jasin (REG) | Scalable Singular Value Decomposition for real world datasets | Jack Good |
+| April | 21 | David Salvador-Jasin (REG) | SVD-ROM: SVD-based Reduced Order Modeling of Massive Arrays (continued) | Jack Good |
 | April | 28 | Levan & Camila (REG) | HeartFM project overview | Jack Good |
 | May | 5 | - | - | Jack Good |
 | May | 12 | REG | Hack Week projects | Jack Good |
