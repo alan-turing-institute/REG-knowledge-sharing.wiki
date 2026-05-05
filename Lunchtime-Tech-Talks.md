@@ -19,7 +19,7 @@ Unless indicated otherwise all Tech Talks start at 1:00pm on Tuesdays on Zoom an
 | --------: | ----: | -----------------               | ------------------------------- | -------------------- | 
 | April | 21 | David Salvador-Jasin (REG) | SVD-ROM: SVD-based Reduced Order Modeling of Massive Arrays (continued) | Jack Good |
 | April | 28 | - | - | Jack Good |
-| May | 5 | Iain Stenson | Are you smarter than an LLM? | Jack Good |
+| May | 5 | Iain Stenson | Epistemology and AGI | Jack Good |
 | May | 12 | REG | Hack Week projects | Jack Good |
 | May | 19 | Levan, Rosie, Fede, Camila (REG) | HeartFM project overview | Margaret Hamilton |
 | May | 26 | - | - | Jack Good |
