@@ -17,9 +17,15 @@ Unless indicated otherwise all Tech Talks start at 1:00pm on Tuesdays on Zoom an
 
 | Month     | Date  | Speaker                         | Topic (if known)  | Meeting Room |                                                                         
 | --------: | ----: | -----------------               | ------------------------------- | -------------------- | 
+| May | 19 | - | - | Margaret Hamilton |
+| May | 26 | Levan, Rosie, Fede, Camila (REG) | HeartFM project overview | Jack Good |
+| June | 02 | - | - | TBD |
+| June | 09 | - | - | TBD |
+| June | 16 | - | - | TBD |
+| June | 23 | - | - | TBD |
+| June | 30 | - | - | TBD |
 
-| May | 19 | Levan, Rosie, Fede, Camila (REG) | HeartFM project overview | Margaret Hamilton |
-| May | 26 | - | - | Jack Good |
+
 
 
 ## Previous Talks
