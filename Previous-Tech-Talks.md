@@ -6,6 +6,8 @@ Talks prior to 2026 can be found [here](https://github.com/alan-turing-institute
 
 | Month     | Date |  Speaker(s)    | Topic                        | Link(s)	                  |
 | --------: | ----:|  ------------ | ---------------------------- |	------------------------- |
+| May | 26 | Levan, Rosie, Fede, Camila (REG) | HeartFM project overview | [Recording(https://thealanturininstitute.sharepoint.com/:f:/s/ResearchEngineering/IgAx86sMVmwfQZYyNUskLO_fAZ0VlDXkDQDBLLB4JRRUeUM?e=eL214o)] |
+| May | 19 | REG | REG Knowledge Sharing: Tips and Tricks on Coding Agents | [Recording(https://thealanturininstitute.sharepoint.com/:f:/s/ResearchEngineering/IgCyTmWdzBtgRL1dSvLYibHOAf7A9OoEJscrZuceOb3o4Qg?e=PKiwVg) |
 | May | 12 | REG | Hack Week projects | [Recording](https://thealanturininstitute.sharepoint.com/:f:/s/ResearchEngineering/IgAfres1iHeATaqG2xux1_TAAZF08EcOIy7jLlQt4JqJZDY?e=5fDWJc) |
 | May | 5 | Iain Stenson | Epistemology and AGI | [Recording](https://thealanturininstitute.sharepoint.com/:f:/s/ResearchEngineering/IgCy09tS2enfRqgqcBCvXHJ8AT2ZT8YDQFNpJp2y96IIyZw?e=eQvwX0) |
 | April | 21 | David Salvador-Jasin (REG) | SVD-ROM: SVD-based Reduced Order Modeling of Massive Arrays (continued) | [Recording](https://thealanturininstitute.sharepoint.com/:f:/s/ResearchEngineering/IgBsr3UNRYUMTor4OBAxD7L2AZMxdupr-zmTfsfUwwonlcQ?e=yTgEva) |
