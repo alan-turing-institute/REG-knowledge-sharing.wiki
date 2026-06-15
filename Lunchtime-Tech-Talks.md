@@ -17,7 +17,6 @@ Unless indicated otherwise all Tech Talks start at 1:00pm on Tuesdays on Zoom an
 
 | Month     | Date  | Speaker                         | Topic (if known)  | Meeting Room |                                                                         
 | --------: | ----: | -----------------               | ------------------------------- | -------------------- | 
-| June | 02 | - | - | TBD |
 | June | 16 | - | - | TBD |
 | June | 23 | - | - | TBD |
 | June | 30 | - | - | TBD |
