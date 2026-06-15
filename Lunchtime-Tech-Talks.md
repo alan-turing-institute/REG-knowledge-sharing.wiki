@@ -22,9 +22,13 @@ Unless indicated otherwise all Tech Talks start at 1:00pm on Tuesdays on Zoom an
 | June | 23 | - | - | TBD |
 | June | 30 | - | - | TBD |
 | July | 7 | Penelope Yong | Code formatters from scratch (fun title tbc) | TBD |
-
-
-
+| July | 14 | - | - | TBD |
+| July | 21 | - | - | TBD |
+| July | 28 | - | - | TBD |
+| August | 4 | - | - | TBD |
+| August | 11 | - | - | TBD |
+| August | 18 | - | - | TBD |
+| August | 25 | - | - | TBD |
 
 ## Previous Talks
 
