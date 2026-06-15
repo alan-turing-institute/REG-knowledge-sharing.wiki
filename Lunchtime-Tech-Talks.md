@@ -17,17 +17,17 @@ Unless indicated otherwise all Tech Talks start at 1:00pm on Tuesdays on Zoom an
 
 | Month     | Date  | Speaker                         | Topic (if known)  | Meeting Room |                                                                         
 | --------: | ----: | -----------------               | ------------------------------- | -------------------- | 
-| June | 16 | - | - | TBD |
-| June | 23 | - | - | TBD |
-| June | 30 | - | - | TBD |
-| July | 7 | Penelope Yong | Code formatters from scratch (fun title tbc) | TBD |
-| July | 14 | - | - | TBD |
-| July | 21 | - | - | TBD |
-| July | 28 | - | - | TBD |
-| August | 4 | - | - | TBD |
-| August | 11 | - | - | TBD |
-| August | 18 | - | - | TBD |
-| August | 25 | - | - | TBD |
+| June | 16 | - | - | Jack Good |
+| June | 23 | - | - | Jack Good |
+| June | 30 | - | - | Margaret Hamilton |
+| July | 7 | Penelope Yong | Code formatters from scratch (fun title tbc) | Jack Good |
+| July | 14 | - | - | Jack Good |
+| July | 21 | - | - | Jack Good |
+| July | 28 | - | - | Jack Good |
+| August | 4 | - | - | Jack Good |
+| August | 11 | - | - | Jack Good |
+| August | 18 | - | - | Jack Good |
+| August | 25 | - | - | Jack Good |
 
 ## Previous Talks
 
