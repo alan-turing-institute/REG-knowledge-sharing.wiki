@@ -17,7 +17,7 @@ Unless indicated otherwise all Tech Talks start at 1:00pm on Tuesdays on Zoom an
 
 | Month     | Date  | Speaker                         | Topic (if known)  | Meeting Room |                                                                         
 | --------: | ----: | -----------------               | ------------------------------- | -------------------- | 
-| June | 30 | REG | *Virtual Environments*: REG Knowledge Sharing: Tips and Tricks | Margaret Hamilton |
+| June | 30 | REG | **Virtual Environments**: REG Knowledge Sharing: Tips and Tricks | Margaret Hamilton |
 | July | 7 | Penelope Yong (REG) | Code formatters from scratch (fun title tbc) | Jack Good |
 | July | 14 | David SJ, Carlos, Jim, David L-J | Tux at the Turing | Jack Good |
 | July | 21 | - | - | Jack Good |
