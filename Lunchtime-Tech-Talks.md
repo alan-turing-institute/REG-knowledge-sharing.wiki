@@ -17,7 +17,6 @@ Unless indicated otherwise all Tech Talks start at 1:00pm on Tuesdays on Zoom an
 
 | Month     | Date  | Speaker                         | Topic (if known)  | Meeting Room |                                                                         
 | --------: | ----: | -----------------               | ------------------------------- | -------------------- | 
-| June | 23 | Levan Bokeria (REG) | Karpathy's LLM Wikis | Jack Good |
 | June | 30 | REG | REG Knowledge Sharing: Tips and Tricks for Virtual Environments | Margaret Hamilton |
 | July | 7 | Penelope Yong (REG) | Code formatters from scratch (fun title tbc) | Jack Good |
 | July | 14 | David SJ, Carlos, Jim, David L-J | Tux at the Turing | Jack Good |
