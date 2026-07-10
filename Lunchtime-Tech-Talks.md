@@ -19,9 +19,9 @@ Unless indicated otherwise all Tech Talks start at 1:00pm on Tuesdays on Zoom an
 | --------: | ----: | -----------------               | ------------------------------- | -------------------- | 
 | June | 30 | REG | **Virtual Environments**: REG Knowledge Sharing: Tips and Tricks | Margaret Hamilton |
 | July | 7 | Penelope Yong (REG) | Algorithms for code formatting: the pretty, the ugly, and the *ugly* | Jack Good |
-| July | 14 | David SJ, Carlos, Jim, David L-J | Tux at the Turing | Jack Good |
+| July | 14 | - | - | Jack Good |
 | July | 21 | - | - | Jack Good |
-| July | 28 | - | - | Jack Good |
+| July | 28 | David SJ, Carlos, Jim, David L-J | Tux at the Turing | Jack Good |
 | August | 4 | - | - | Jack Good |
 | August | 11 | - | - | Jack Good |
 | August | 18 | - | - | Jack Good |
