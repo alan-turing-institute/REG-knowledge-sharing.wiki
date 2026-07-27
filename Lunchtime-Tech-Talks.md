@@ -25,7 +25,7 @@ Unless indicated otherwise all Tech Talks start at 1:00pm on Tuesdays on Zoom an
 | August | 4 | Fede and Iain (REG) | ERPxCape demo | Jack Good |
 | August | 11 | - | - | Jack Good |
 | August | 18 | - | - | Jack Good |
-| August | 25 | Isabel * Away day team | REG away days: what works and what doesn't  | Jack Good |
+| August | 25 | Isabel & Away day team | REG away days: what works and what doesn't  | Jack Good |
 
 ## Previous Talks
 
