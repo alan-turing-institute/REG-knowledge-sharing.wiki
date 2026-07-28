@@ -6,12 +6,10 @@ Talks prior to 2026 can be found [here](https://github.com/alan-turing-institute
 
 | Month     | Date |  Speaker(s)    | Topic                        | Link(s)	                  |
 | --------: | ----:|  ------------ | ---------------------------- |	------------------------- |
-
-| June | 30 | REG | **Virtual Environments**: REG Knowledge Sharing: Tips and Tricks | [Recording]() |
 | July | 28 | David SJ, Carlos, Jim, David L-J (REG) | Tux at the Turing | [Recording]() |
-| July | 7 | Penelope Yong (REG) | Algorithms for code formatting: the pretty, the ugly, and the *ugly* | [Recording]() |
-
-| June | 23 | Levan Bokeria (REG) | Karpathy's LLM Wikis | [Recording coming]() |
+| July | 7 | Penelope Yong (REG) | Algorithms for code formatting: the pretty, the ugly, and the *ugly* | [Recording](https://thealanturininstitute.sharepoint.com/:f:/s/ResearchEngineering/IgCBnZtibORHQqTybwyhhtGQAXEKqn0uTlnpjYELJNXkOT8?e=aRfeIi) |
+| June | 30 | REG | **Virtual Environments**: REG Knowledge Sharing: Tips and Tricks | [Recording](https://thealanturininstitute.sharepoint.com/:f:/s/ResearchEngineering/IgBPEl0P7KFMRLzrB-1tPZtPAcfAsvw86AIaDdILxNVwsOo?e=RXjSVQ) |
+| June | 23 | Levan Bokeria (REG) | Karpathy's LLM Wikis | - |
 | May | 26 | Levan, Rosie, Fede, Camila (REG) | HeartFM project overview | [Recording](https://thealanturininstitute.sharepoint.com/:f:/s/ResearchEngineering/IgAx86sMVmwfQZYyNUskLO_fAZ0VlDXkDQDBLLB4JRRUeUM?e=eL214o) |
 | May | 19 | REG | REG Knowledge Sharing: Tips and Tricks on Coding Agents | [Recording](https://thealanturininstitute.sharepoint.com/:f:/s/ResearchEngineering/IgCyTmWdzBtgRL1dSvLYibHOAf7A9OoEJscrZuceOb3o4Qg?e=PKiwVg) |
 | May | 12 | REG | Hack Week projects | [Recording](https://thealanturininstitute.sharepoint.com/:f:/s/ResearchEngineering/IgAfres1iHeATaqG2xux1_TAAZF08EcOIy7jLlQt4JqJZDY?e=5fDWJc) |
