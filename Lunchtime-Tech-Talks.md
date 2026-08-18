@@ -17,8 +17,7 @@ Unless indicated otherwise all Tech Talks start at 1:00pm on Tuesdays on Zoom an
 
 | Month     | Date  | Speaker                         | Topic (if known)  | Meeting Room |                                                                         
 | --------: | ----: | -----------------               | ------------------------------- | -------------------- | 
-| August | 18 | Andy | Testing the tagline; Are we the UK's _national_ institute - does data science and AI back this up?
- | Jack Good |
+| August | 18 | Andy | Testing the tagline; Are we the UK's _national_ institute - does data science and AI back this up? | Jack Good |
 | August | 25 | Isabel & Away day team | REG away days: what works and what doesn't  | Jack Good |
 | September | 1 | - | - | Jack Good |
 | September | 8 | - | - | Jack Good |
