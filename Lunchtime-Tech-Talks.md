@@ -17,7 +17,7 @@ Unless indicated otherwise all Tech Talks start at 1:00pm on Tuesdays on Zoom an
 
 | Month     | Date  | Speaker                         | Topic (if known)  | Meeting Room |                                                                         
 | --------: | ----: | -----------------               | ------------------------------- | -------------------- | 
-| August | 18 | Andy | "What do we mean by 'national' in our claim 'We are UK’s national institute ...'" | Jack Good |
+| August | 18 | Andy | What do we mean by 'national' in our claim 'We are UK’s national institute ...' | Jack Good |
 | August | 25 | Isabel & Away day team | REG away days: what works and what doesn't  | Jack Good |
 | September | 1 | - | - | Jack Good |
 | September | 8 | - | - | Jack Good |
