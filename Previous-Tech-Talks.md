@@ -6,8 +6,8 @@ Talks prior to 2026 can be found [here](https://github.com/alan-turing-institute
 
 | Month     | Date |  Speaker(s)    | Topic                        | Link(s)	                  |
 | --------: | ----:|  ------------ | ---------------------------- |	------------------------- |
-| August | 4 | Fede and Iain (REG) | ERPxCape demo | Recording |
-| August | 11 | James G | What is the gradient? | Recording |
+| August | 4 | Fede and Iain (REG) | ERPxCape demo | [Recording](https://thealanturininstitute.sharepoint.com/:f:/r/sites/ResearchEngineering/Shared%20Documents/Corporate_Duties/Events/Tech-Talks/2026-08-04%20ERPxCape%20demo?d=wec620b9fce6346b6b40e75ad6abeea42&csf=1&web=1&e=JqeOO9) |
+| August | 11 | James G | What is the gradient? | [Recording](https://thealanturininstitute.sharepoint.com/:f:/r/sites/ResearchEngineering/Shared%20Documents/Corporate_Duties/Events/Tech-Talks/2026-08-11%20What%20is%20the%20gradient?d=w73f248b79def4c49bbf5aee03cb98d57&csf=1&web=1&e=rWFYMS) |
 | July | 28 | David SJ, Carlos, Jim, David L-J (REG) | Tux at the Turing | [Slides](https://thealanturininstitute.sharepoint.com/:f:/r/sites/ResearchEngineering/Shared%20Documents/Corporate_Duties/Events/Tech-Talks/2026-07-28%20Tux%20at%20the%20Turing?d=wd6638f1d8596402bb0869e0b9fce9206&csf=1&web=1&e=yOPhSa) |
 | July | 7 | Penelope Yong (REG) | Algorithms for code formatting: the pretty, the ugly, and the *ugly* | [Recording](https://thealanturininstitute.sharepoint.com/:f:/s/ResearchEngineering/IgCBnZtibORHQqTybwyhhtGQAXEKqn0uTlnpjYELJNXkOT8?e=aRfeIi) |
 | June | 30 | REG | **Virtual Environments**: REG Knowledge Sharing: Tips and Tricks | [Recording](https://thealanturininstitute.sharepoint.com/:f:/s/ResearchEngineering/IgBPEl0P7KFMRLzrB-1tPZtPAcfAsvw86AIaDdILxNVwsOo?e=RXjSVQ) |
