@@ -19,7 +19,7 @@ Unless indicated otherwise all Tech Talks start at 1:00pm on Tuesdays on Zoom an
 | --------: | ----: | -----------------               | ------------------------------- | -------------------- | 
 | August | 18 | Andy | Testing the tagline; Are we the UK's _national_ institute - does data science and AI back this up? | Jack Good |
 | August | 25 | Isabel & Away day team | REG away days: what works and what doesn't  | Jack Good |
-| September | 1 | - | - | Jack Good |
+| September | 1 | Rosie | Dry run for RSE Emerging voice talk (15 mins only!)| Jack Good |
 | September | 8 | - | - | Jack Good |
 | September | 15 | - | - | Jack Good |
 | September | 22 | - | - | Jack Good |
