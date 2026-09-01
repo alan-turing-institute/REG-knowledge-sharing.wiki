@@ -6,7 +6,7 @@ Talks prior to 2026 can be found [here](https://github.com/alan-turing-institute
 
 | Month     | Date |  Speaker(s)    | Topic                        | Link(s)	                  |
 | --------: | ----:|  ------------ | ---------------------------- |	------------------------- |
-| September | 1 | Rosie | Dry run for RSE Emerging voice talk (15 mins only!)| [Recording]() |
+| September | 1 | Rosie | Dry run for RSE Emerging voice talk (15 mins only!)| No Recording |
 | August | 25 | Isabel & Away day team | REG away days: what works and what doesn't  | [Recording](https://thealanturininstitute.sharepoint.com/:f:/s/ResearchEngineering/IgDk8p37Xc50SoqKcS-h_4IbAYp3rLWKBg42Pks9UzPo4y8?e=XcPOQy) |
 | August | 18 | Andy | Testing the tagline; Are we the UK's _national_ institute - does data science and AI back this up? | [Recording](https://thealanturininstitute.sharepoint.com/:f:/s/ResearchEngineering/IgDk8p37Xc50SoqKcS-h_4IbAYp3rLWKBg42Pks9UzPo4y8?e=XcPOQy) |
 | August | 4 | Fede and Iain (REG) | ERPxCape demo | [Recording](https://thealanturininstitute.sharepoint.com/:f:/r/sites/ResearchEngineering/Shared%20Documents/Corporate_Duties/Events/Tech-Talks/2026-08-04%20ERPxCape%20demo?d=wec620b9fce6346b6b40e75ad6abeea42&csf=1&web=1&e=JqeOO9) |
