@@ -17,11 +17,11 @@ Unless indicated otherwise all Tech Talks start at 1:00pm on Tuesdays on Zoom an
 
 | Month     | Date  | Speaker                         | Topic (if known)  | Meeting Room |                                                                         
 | --------: | ----: | -----------------               | ------------------------------- | -------------------- | 
-| September | 8 | - | - | Jack Good |
-| September | 15 | - | - | Jack Good |
-| September | 22 | - | - | Jack Good |
-| September | 29 | - | - | Jack Good |
-| October | 6 | - | - | Jack Good |
+| October | 13 | - | - | Jack Good |
+| October | 20 | - | - | Jack Good |
+| October | 27 | - | - | Jack Good |
+| November | 3 | - | - | Jack Good |
+| November | 10 | - | - | Jack Good |
 
 ## Previous Talks
 
