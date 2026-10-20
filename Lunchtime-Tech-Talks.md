@@ -1,6 +1,16 @@
-The Research Engineering team meets for *Lunchtime Tech Talks* most Tuesdays over lunch (1:00pm start).
+The Research Engineering team organises *Lunchtime Tech Talks* on Tuesdays over lunch (1:00pm start).
+
 
 Open to everyone - feel free to join and forward to Turing colleagues and collaborators! We are meeting remotely on Zoom and in-person at the Turing. The Zoom link is bookmarked on our #reg Slack channel, it is linked to the calendar invites, and is available on request for non-Turing attendees. Occasionally, talks will be advertised as REG-only with a different link - please don't forward the link in those cases.
+
+**The meetings are self-organised**. If you would like to host a tech talk on a specific topic, please follow the steps below: 
+- Choose a Tuesday for your talk. Check there are no other talks listed in the calendar below on this wiki page. Add your talk to the schedule below. 
+- Find a free physical room for that Tuesday.
+- Create an Outlook calendar event on that Tuesday, from 1-2pm, inviting regtechtalks@turing.ac.uk, Hut23@turing.ac.uk, and anyone else you'd like to invite. 
+- **Before sending the calendar invite**, remove the automatically generated zoom link from the calendar event, and swap it with our permanent Zoom link which you can find bookmarked on the #reg Slack channel. 
+- Finally, advertise the event on the #reg Slack channel. 
+- The meetings are no longer automatically recorded. If you would like to record the meeting, record it locally on your laptop and then upload to our Sharepoint drive folder for tech talk recordings. 
+- After the meeting, please update the calendar on this wiki page by removing the entry and copying it over to the previous tech talk wiki page [here](https://github.com/alan-turing-institute/REG-knowledge-sharing/wiki/Previous-Tech-Talks).
 
 ## Mailing List
 
