@@ -9,7 +9,7 @@ Open to everyone - feel free to join and forward to Turing colleagues and collab
 - Create an Outlook calendar event on that Tuesday, from 1-2pm, inviting regtechtalks@turing.ac.uk, Hut23@turing.ac.uk, and anyone else you'd like to invite. 
 - **Before sending the calendar invite**, remove the automatically generated zoom link from the calendar event, and swap it with our permanent Zoom link which you can find bookmarked on the #reg Slack channel. We do not put that Zoom link on this public-facing Wiki page.
 - Advertise your event on the #reg Slack channel. 
-- The meetings are no longer automatically recorded. If you would like to record the meeting, **record it locally on your laptop** and then upload to our Sharepoint drive folder for tech talk recordings. Do not use cloud recording as you will not be able to access the recording afterwards. 
+- The meetings are no longer automatically recorded. If you would like to record the meeting, **record it locally on your laptop** and then upload to our [Sharepoint](https://thealanturininstitute.sharepoint.com/:f:/s/ResearchEngineering/IgD8Qm9kP912Spw22zdUJ3HTAUjt7JSnVfmamZ70oUrZ7e0?e=IyEn7z) drive folder for tech talk recordings. Do not use cloud recording as you will not be able to access the recording afterwards. 
 - After the meeting, please update the calendar on this wiki page by moving your entry over to the previous tech talk wiki page [here](https://github.com/alan-turing-institute/REG-knowledge-sharing/wiki/Previous-Tech-Talks), linking the sharepoint folder link to the recording.
 
 ## Mailing List
