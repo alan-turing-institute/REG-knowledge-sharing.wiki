@@ -27,11 +27,12 @@ Unless indicated otherwise all Tech Talks start at 1:00pm on Tuesdays on Zoom an
 
 | Month     | Date  | Speaker                         | Topic (if known)  | Meeting Room |                                                                         
 | --------: | ----: | -----------------               | ------------------------------- | -------------------- | 
-| October | 13 | - | - | Jack Good |
-| October | 20 | - | - | Jack Good |
-| October | 27 | - | - | Jack Good |
-| November | 3 | - | - | Jack Good |
+| October | 20 | - | - | TBD |
+| October | 27 | - | - | TBD |
+| November | 3 | - | - | TBD |
 | November | 10 | Andy S | Automating RCP | Jack Good |
+| November | 17 | - | - | TBD |
+| November | 24 | - | - | TBD |
 
 ## Previous Talks
 
