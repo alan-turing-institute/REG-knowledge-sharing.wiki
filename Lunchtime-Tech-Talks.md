@@ -31,7 +31,7 @@ Unless indicated otherwise all Tech Talks start at 1:00pm on Tuesdays on Zoom an
 | November | 10 | Andy S | 404: Colleague Not Found: who are our GitHub users? | Jack Good |
 | November | 17 | - | - | TBD |
 | November | 24 | Arielle Bennett & OSSA | Input to the UKRI Software Guidance Consultation | Jack Good |
-| December | 1 | Andy S | Automating RCP | TBD |
+| December | 1 | Andy S | Automating RCP | David Blackwell |
 | December | 8 | - | - | TBD |
 | December | 15 | - | - | TBD |
 
